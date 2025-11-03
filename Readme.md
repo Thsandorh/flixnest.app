@@ -68,7 +68,7 @@ If you have a suggestion, bug report, or feature request, open an issue, submit 
 
 - Official Website: [https://flixnest.app](https://flixnest.app)  
 - Google Play: [https://play.google.com/store/apps/details?id=hu.kinetik.streamapp](https://play.google.com/store/apps/details?id=hu.kinetik.streamapp)  
-- Discord Community: [https://discord.gg/fwRjBrndf](https://discord.gg/fwRjBrndf)  
+- Discord Community: [[https://discord.gg/fwRjBrndf](https://discord.gg/fwRjBrndf](https://discord.gg/amevtueFsJ))  
 - Reddit Community: [https://www.reddit.com/r/FlixNest](https://www.reddit.com/r/FlixNest)
 
 ---
